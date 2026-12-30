@@ -8,8 +8,8 @@ import { disposeThreeSceneResources } from '../features/games/three/Scene3DConta
 describe('Escenas 3D: IBL seguro sin WebGLCubeRenderTarget', () => {
   it('reemplaza drei Environment/Lightformer por ProceduralRoomEnvironment en toda la app', () => {
     const files = [
-      'src/components/games3d/pbrKit.ts',
-      'src/components/games3d/Scene3DContainer.tsx',
+      'src/features/games/three/pbrKit.ts',
+      'src/features/games/three/Scene3DContainer.tsx',
       'src/components/three/ThreeStageWrapper.tsx',
     ];
 
@@ -24,7 +24,7 @@ describe('Escenas 3D: IBL seguro sin WebGLCubeRenderTarget', () => {
 
   it('Scene3DContainer delega la destrucción del renderer a R3F sin gl.dispose() prematuro', () => {
     const source = readFileSync(
-      resolve(process.cwd(), 'src/components/games3d/Scene3DContainer.tsx'),
+      resolve(process.cwd(), 'src/features/games/three/Scene3DContainer.tsx'),
       'utf8'
     );
     expect(source).not.toMatch(/gl\.dispose\s*\(/);

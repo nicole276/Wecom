@@ -177,7 +177,7 @@ describe('Fase 28 UX Fusion: Navegación Híbrida + Estudio Galería 4+5+3 con D
     // EditorialColumnsGrid.tsx intacto como landing 4 columnas
     const gridPath = path.resolve(
       process.cwd(),
-      'src/components/EditorialColumnsGrid.tsx'
+      'src/pages/HomePage.tsx'
     );
     const src = fs.readFileSync(gridPath, 'utf8');
     expect(src).toContain('EditorialColumnsGrid');

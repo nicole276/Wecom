@@ -69,7 +69,7 @@ describe('Fase 36 · Blanco Galería (#FFFFFF), Arena Editorial, Marquee, Retenc
   });
 
   it('define tokens --bg-canvas: #FFFFFF y respaldo opcional [data-theme="arena"] en src/index.css', () => {
-    const cssPath = path.resolve(process.cwd(), 'src/index.css');
+    const cssPath = path.resolve(process.cwd(), 'src/styles/index.css');
     const css = fs.readFileSync(cssPath, 'utf8');
     expect(css).toContain('--bg-canvas: #FFFFFF');
     expect(css).toContain('--bg-surface: #F7F7F7');

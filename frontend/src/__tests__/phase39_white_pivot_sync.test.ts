@@ -327,7 +327,7 @@ describe('Fase 39 · Pivote Blanco Retail, AnnouncementMarquee y Pestaña Dinám
 
   it('mantiene tokens Blancos Retail en index.css y oculta AnnouncementMarquee, CompactHeader y SubcategoryBar en view.kind === "merchant"', async () => {
     const css = fs.readFileSync(
-      path.resolve(process.cwd(), 'src/index.css'),
+      path.resolve(process.cwd(), 'src/styles/index.css'),
       'utf8'
     );
     expect(css).toContain('--bg-canvas: #FFFFFF');

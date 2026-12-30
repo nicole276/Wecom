@@ -541,7 +541,7 @@ describe('Fase 43 · Cierre (39/40) + Vitrina y Conversión Retail Avanzada', ()
 
     // Contrato documentado existe en raíz
     expect(
-      fs.existsSync(path.resolve(process.cwd(), 'CONTRATO_STUDIO_A_GRAVITY.md'))
+      fs.existsSync(path.resolve(process.cwd(), '../CONTRATO_STUDIO_A_GRAVITY.md'))
     ).toBe(true);
   });
 });

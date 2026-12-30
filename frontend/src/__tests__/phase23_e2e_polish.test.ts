@@ -49,7 +49,7 @@ describe('Fase 23 E2E Polish: Kit Completo (-15%) y pluralización de Checkout',
     // Contrato de código fuente: la vista de inmersión calcula el total con 15% off
     // cuando la cantidad seleccionada es >= 3, alineado con el badge "Kit Completo (3 uds)".
     const source = fs.readFileSync(
-      path.resolve(process.cwd(), 'src/components/CategoryImmersionView.tsx'),
+      path.resolve(process.cwd(), 'src/pages/ProductPage.tsx'),
       'utf8'
     );
 

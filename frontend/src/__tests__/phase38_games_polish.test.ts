@@ -8,7 +8,7 @@ vi.mock('canvas-confetti', () => ({
 }));
 
 let forceScene3DThrow = false;
-vi.mock('../components/games3d/Scene3DContainer', () => ({
+vi.mock('../features/games/three/Scene3DContainer', () => ({
   usePrefersReducedMotion: () => false,
   disposeThreeSceneResources: vi.fn(),
   Scene3DContainer: ({
